@@ -18,10 +18,10 @@ pyenv virtualenv 3.14 aiven
 mkdir -p "$HOME/src/aiven"
 printf '%s\n' aiven >"$HOME/src/aiven/.python-version"
 
-if [[ ! -e ~/src/aiven-agent ]]; then
-    git clone git@github.com:mbertheau/aiven-agent.git ~/src/aiven-agent
+if [[ ! -e ~/src/aiven/aiven-agent ]]; then
+    git clone git@github.com:mbertheau/aiven-agent.git ~/src/aiven/aiven-agent
 fi
-~/src/aiven-agent/install.sh
+~/src/aiven/aiven-agent/install.sh
 
 ~/src/dotfiles/install-1password.sh
 ~/src/dotfiles/install-vault.sh
